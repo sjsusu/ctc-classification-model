@@ -36,7 +36,7 @@ main
 ├── LICENSE
 └── README.md
 ```
-Original data is available [here](https://github.com/imsanjoykb/Microfluidic-Device-Data-CTC_Model/tree/master/NewTimeSeriesDataForCells).
+Original data is available in the [ Microfluidic-Device-Data-CTC_Model](https://github.com/imsanjoykb/Microfluidic-Device-Data-CTC_Model/tree/master/NewTimeSeriesDataForCells) repository by [imsanjoykb](https://github.com/imsanjoykb) (Sanjoy Kumar), under the ```soft_dir``` and ```hard_dir``` directories.
 
 ## Required Packages
 * NumPy
@@ -49,5 +49,9 @@ Packages are available together in [```environment.yml```](environment.yml) for 
 ```
 conda env create -f environment.yml
 ```
+
 ## Running Project
 After obtaining required packages, any notebook in the [```training```](training) directory can be run.
+
+## Citation
+Work in progress...
